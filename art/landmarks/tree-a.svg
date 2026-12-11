@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220" preserveAspectRatio="xMidYMid meet">
+<g id="trunk"><polygon points="73,220 87,220 84,132 76,132" fill="#1F1813"/><polygon points="82.6,169.5 99.3,136.7 96.7,135.3 77.4,166.5" fill="#1F1813"/><polygon points="81.1,174.7 63.3,147.2 60.7,148.8 76.9,177.3" fill="#1F1813"/></g>
+<clipPath id="head-a"><circle cx="80" cy="84" r="64"/></clipPath>
+<g id="head" clip-path="url(#head-a)"><rect width="160" height="220" fill="#5F7D45"/><g fill="#9BB06B"><circle cx="68" cy="76" r="64"/></g></g>
+</svg>

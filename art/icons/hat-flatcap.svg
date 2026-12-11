@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" preserveAspectRatio="xMidYMid meet">
+<g id="cap"><path d="M4,43 C3,35 8,29.5 18,27.5 Q34,24.5 46,24 Q56,24 58.5,32 L56,39.5 Q30,46 4,43 Z" fill="#1F1813"/><path d="M44,38.5 Q55,35.5 62.5,41 L61,44.5 Q52,47 43,45 Z" fill="#1F1813"/><polygon points="44.2,39.2 50,38.1 56.8,39.5 57.2,37.5 50,35.9 43.8,36.8" fill="#D9A03A"/><polygon points="9.6,38.1 20.4,32.1 34.1,29.6 48,29 48,27 33.9,27.4 19.6,29.9 8.4,35.9" fill="#D9A03A"/><circle cx="46" cy="24.4" r="3.2" fill="#D9A03A"/></g>
+</svg>
